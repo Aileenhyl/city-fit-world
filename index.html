@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff0d5">
+<title>城市人格 · 全球版</title>
+<meta name="description" content="从工作、气候和日常偏好出发，在全球 511 个百万人口城市区域中找到合适的生活，提供 5 题速测和 20 题完整版。">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="questions.js"></script><script defer src="match.js"></script><script defer src="app.js"></script>
+</head>
+<body class="home">
+<picture class="sky" aria-hidden="true"><img src="journey.webp" alt=""></picture>
+<header class="top">
+<button class="brand" data-act="home" aria-label="城市人格首页"><img src="logo.svg" alt="">城市人格<em>全球版</em></button>
+<nav aria-label="辅助功能">
+<button id="atlasNav" data-act="cities"><span data-icon="book"></span>城市图鉴</button><button id="reviewNav" data-act="review"><span data-icon="book"></span>检查答案</button><button data-act="help"><span data-icon="help"></span>测试说明</button>
+</nav>
+</header>
+<main id="main"></main>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="dialoghead"><h2 id="modalTitle"></h2><button class="close" data-act="dismiss" aria-label="关闭" autofocus><span data-icon="close"></span></button></div><div id="sheet"></div></dialog>
+<div id="toast" role="status"></div>
+<noscript>请打开浏览器的 JavaScript 功能来进行测试。</noscript>
+</body>
+</html>
