@@ -4,7 +4,7 @@ const {questions,quickWeights,ABC}=typeof module!=='undefined'?require('./questi
 const related=[
  ['AH','BH','BG','CD','DEG','EF','FG'],['AB','CD','FG','GH','CE'],
  ['BD','BE','CG','EF','AH','AD'],['AB','AD','BC','CE','EF','FH','GH'],
- ['AH','BE','CF','CG','DF','DG'],['AB','CD','BE'],['AB','BC','CD','DE'],
+ ['AH','BE','CF','CG','DF','DG'],['AB','CD','BE'],['AB','BC','CD','DE','EF'],
  ['AB','AE','CD','BE','AF'],['AD','BC','CF','BE'],['AB','BF','CD','DG','EF','BH','AH','EH'],
  ['AB','AC','BE','DF','CF'],['AE','BC','BF','DE'],
  ['AF','BC','BF','DE'],['AB','BC','CE','CD'],['AB','AC','DE','EF'],
